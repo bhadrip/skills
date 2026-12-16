@@ -1,0 +1,15 @@
+{
+  "manifest_version": "0.4",
+  "name": "matsya",
+  "display_name": "Matsya",
+  "version": "0.1.0",
+  "author": {"name":"bhadrip"},
+  "description": "Inspect a local study, run a two-group RNA analysis and trace the numbers in a private HTML report.",
+  "license": "MIT",
+  "server": {
+    "type":"uv","entry_point":"scripts/server.py",
+    "mcp_config":{"command":"uv","args":["run","--frozen","--directory","${__dirname}","scripts/server.py"],"env":{"RNA_STUDY":"${user_config.study}"}}
+  },
+  "user_config":{"study":{"type":"directory","title":"Study folder","description":"Select the folder with study.json, samples.csv and counts.csv or cells.h5ad. Use only trusted input files.","required":true}},
+  "compatibility":{"platforms":["darwin","linux","win32"],"runtimes":{"python":">=3.11,<3.13"}}
+}

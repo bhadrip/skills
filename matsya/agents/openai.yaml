@@ -1,0 +1,4 @@
+interface:
+  display_name: "Matsya"
+  short_description: "Trace RNA findings to samples and source studies"
+  default_prompt: "Use $matsya to inspect my local RNA study, ask for missing information and explain the proposed comparison before running it."

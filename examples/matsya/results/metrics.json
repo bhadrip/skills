@@ -1,0 +1,12 @@
+{
+  "features_retained": 15549,
+  "pca_percent": [
+    76.91330276564548,
+    8.619868882880326
+  ],
+  "normalization": "DESeq2 size factors",
+  "model": true,
+  "tested": 15546,
+  "higher": 838,
+  "lower": 926
+}
