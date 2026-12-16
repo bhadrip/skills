@@ -1,0 +1,13 @@
+{
+  "question": "How does whole-liver expression differ between 96 and 24 hours after partial hepatectomy in wild-type mice?",
+  "organism": "Mus musculus",
+  "tissue": "whole liver",
+  "assay": "bulk",
+  "counts": "untransformed",
+  "reference": "24hrs",
+  "comparison": "96hrs",
+  "independence": "reported_replicates",
+  "model_access": "summaries",
+  "source": "GSE125007",
+  "limitations": "The time groups contain three reported replicates each. Animal independence is assumed for exploratory tests. Batch is unknown. No pre-injury control is used. Whole-tissue expression also reflects cell composition."
+}

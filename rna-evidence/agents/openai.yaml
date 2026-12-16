@@ -1,0 +1,4 @@
+interface:
+  display_name: "RNA Evidence"
+  short_description: "Trace RNA findings to samples and source studies"
+  default_prompt: "Use $rna-evidence to inspect my local RNA study, ask for missing information and explain the proposed comparison before running it."

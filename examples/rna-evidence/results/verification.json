@@ -1,0 +1,15 @@
+{
+  "result": "passed",
+  "checks": [
+    "Gene filter",
+    "Sample totals",
+    "Normalized values",
+    "Group means",
+    "Finding estimates",
+    "Evidence files",
+    "Omission effects and signs",
+    "BH adjustment",
+    "Direction totals"
+  ],
+  "limits": "Checks tables and references. Does not independently refit the model, validate biology or certify publication readiness."
+}

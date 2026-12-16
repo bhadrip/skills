@@ -1,0 +1,32 @@
+{
+  "reference_run": "99474fddb6dd492a",
+  "extension_run": "6cd717973eeb41b3",
+  "extension_sha256": "49854396c5576bbdfeb45d8e272cc80feced6c8ec13909940f3ec4070bf2c90b",
+  "plan": "b83dd1c8808d77072393915955744cb3cb8896422336bbfbbb9a140ace971820",
+  "tools": [
+    "check_evidence",
+    "inspect_study",
+    "read_findings",
+    "run_status",
+    "start_analysis"
+  ],
+  "seconds_worker": 16.65,
+  "same_sha256": {
+    "genes.csv": "7939957a40db38d88c6d1390ab225cd0c65393f66403a6bb04917afa47eb2252",
+    "metrics.json": "30cd370bf0a2dbdcdd7e11eed12790f6ef9667648bacc3c0eed48580d7c9b6b2",
+    "findings.json": "ee7a4d575505d2775842721d3ada5257a33c7bd0ec4346f113639ed4816efadd",
+    "normalized.csv": "a1a7ec2170acf1fd92e373f3f5dc143fc34de7222beebb36fac3f83278589f26",
+    "filter.csv": "53a4ceb31fe924aaac3d1d1bab2686bcf98fecdd16a61fa6014ae08cbb73dfb9",
+    "samples.csv": "6b5fd8aed89856a97d59f10977364d7e7aa2e7a366b0c8122824a8413a073a53",
+    "leave_one_out.csv": "c693a9cabcf5980b10f87097dcfb52166b2749cdec50755a8cf621385445c362"
+  },
+  "observations": 17,
+  "checks": [
+    "missing sheet",
+    "stale approval",
+    "evidence verification",
+    "model access revoked",
+    "tamper detected"
+  ],
+  "scope": "Same computer, separate environments. The MCP client launched the unpacked extension. The Desktop UI was not exercised."
+}

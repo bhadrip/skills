@@ -2,6 +2,15 @@
 
 Public agent skills maintained by [bhadrip](https://github.com/bhadrip). Product compatibility is documented by each skill.
 
+## RNA Evidence
+
+[Try the mouse liver example](examples/rna-evidence/README.md) or install the
+[RNA Evidence skill](rna-evidence/SKILL.md). Claude Desktop, Claude Code and
+Codex use the same local worker to compare two groups of RNA counts. The
+example includes a slide deck, sample data, an offline report and a verified
+rerun. Start with the [intake guide](rna-evidence/references/intake.md) before
+using a new study.
+
 ## Write in My Style
 
 [`write-in-my-style`](write-in-my-style/SKILL.md) learns a writing voice from
