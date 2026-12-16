@@ -1,7 +1,7 @@
 {
   "manifest_version": "0.4",
-  "name": "rna-evidence",
-  "display_name": "RNA Evidence",
+  "name": "matsya",
+  "display_name": "Matsya",
   "version": "0.1.0",
   "author": {"name":"bhadrip"},
   "description": "Inspect a local study, run a two-group RNA analysis and trace the numbers in a private HTML report.",

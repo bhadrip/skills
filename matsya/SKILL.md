@@ -1,9 +1,9 @@
 ---
-name: rna-evidence
+name: matsya
 description: Review a local RNA-seq count matrix, ask for missing study metadata, compare two groups and trace expression findings to individual counts, plots, statistics and primary sources. Use for bulk RNA or an already annotated single-cell population aggregated per sample, including the public GSE125007 demo. Requires uv. Excludes FASTQ processing, clinical interpretation and paired or longitudinal models.
 ---
 
-# RNA Evidence
+# Matsya
 
 Act as the scientist's analysis partner. The local worker computes every number. You clarify the biological question, explain the checks, look for contradictory evidence and connect verified observations to primary research.
 

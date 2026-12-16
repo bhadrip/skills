@@ -45,7 +45,7 @@ def plots(out, q, genes, n, met, ref, case, focus):
             "text.color": INK,
             "xtick.color": INK,
             "ytick.color": INK,
-            "svg.hashsalt": "RNA-evidence",
+            "svg.hashsalt": "Matsya",
         }
     )
 
@@ -269,9 +269,9 @@ def render(out, d, m, x, plan, q, r, n, met):
         else "Values show the difference in log2 of group mean plus one."
     )
     text = f"""<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-    <title>RNA evidence · {e(by)}</title><style>
+    <title>Matsya · {e(by)}</title><style>
     *{{box-sizing:border-box}}body{{margin:0 auto;padding:32px 5vw 70px;max-width:1080px;font:17px/1.55 system-ui;color:#142f3c;overflow-wrap:anywhere}}h1{{font:600 clamp(28px,4vw,46px)/1.15 Georgia;margin:14px 0}}h2{{font-size:24px;margin:38px 0 8px}}small,b,a{{color:#00665d}}span,a{{display:inline-block;margin:3px 6px 3px 0;background:#e6f4f0;padding:5px 9px;border-radius:5px;font-size:14px}}.note{{padding:16px;border-left:4px solid #bd622f;background:#fff4e9}}img{{width:100%;height:auto}}details{{border-top:1px solid #cdd9de;padding:13px 0;break-inside:avoid}}summary{{cursor:pointer;font-weight:600}}table{{width:100%;font-size:14px;text-align:right;white-space:nowrap}}th,td{{padding:5px}}.scroll{{overflow:auto}}.bar{{height:9px}}th:first-child,td:first-child{{text-align:left}}p{{max-width:80ch}}code{{font-size:14px}}@media print{{body{{font-size:11pt}}img{{max-height:280px;object-fit:contain}}}}
-    </style><main><small>RNA EVIDENCE &nbsp; / &nbsp; RESEARCH DRAFT &nbsp; / &nbsp; {e(d["assay"])}</small><h1>{e(d["question"])}</h1>
+    </style><main><small>Matsya &nbsp; / &nbsp; RESEARCH DRAFT &nbsp; / &nbsp; {e(d["assay"])}</small><h1>{e(d["question"])}</h1>
     <p>{e(d["organism"])} · {e(d["tissue"])} · {e(by)} {e(d.get("population", ""))}</p>{chips}
     <p class="note">{e(caveat)} {e(d.get("limitations", ""))}</p>
     <h2>01 &nbsp; Data quality</h2><p>{len(q)} samples · {x.shape[1]:,} input genes · {met["features_retained"]:,} retained with at least 10 total counts. No automatic sample exclusions.</p>{image("quality", "Sample totals and gene detection")}
