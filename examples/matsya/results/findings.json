@@ -1,0 +1,302 @@
+[
+  {
+    "id": "F00",
+    "kind": "observed",
+    "statement": "838 higher and 926 lower \u00b7 96hrs vs 24hrs",
+    "evidence": [
+      "metrics.json",
+      "genes.csv",
+      "samples.csv",
+      "filter.csv"
+    ],
+    "limits": "Estimates assume independent samples and an adequate design. Adjusted p-values apply to a test against zero. The twofold cutoff is an extra effect-size filter. Batch is unknown and could explain differences. Whole-sample RNA cannot separate cell mixture from within-cell changes."
+  },
+  {
+    "id": "F01",
+    "kind": "observed",
+    "statement": "Lcn2 \u00b7 -9.70 log2 fold change \u00b7 96hrs vs 24hrs",
+    "gene": "ENSMUSG00000026822",
+    "estimate": -9.699789580034558,
+    "metric": "log2FoldChange",
+    "support": "Passes both filters \u00b7 adjusted P <1e-300",
+    "sensitivity": "Same direction after every omission",
+    "evidence": [
+      "genes.csv",
+      "normalized.csv",
+      "samples.csv",
+      "input/counts.csv",
+      "leave_one_out.csv"
+    ],
+    "limits": "Estimates assume independent samples and an adequate design. Adjusted p-values apply to a test against zero. The twofold cutoff is an extra effect-size filter. Batch is unknown and could explain differences. Whole-sample RNA cannot separate cell mixture from within-cell changes."
+  },
+  {
+    "id": "F02",
+    "kind": "observed",
+    "statement": "Saa2 \u00b7 -9.39 log2 fold change \u00b7 96hrs vs 24hrs",
+    "gene": "ENSMUSG00000057465",
+    "estimate": -9.388888341170304,
+    "metric": "log2FoldChange",
+    "support": "Passes both filters \u00b7 adjusted P <1e-300",
+    "sensitivity": "Same direction after every omission",
+    "evidence": [
+      "genes.csv",
+      "normalized.csv",
+      "samples.csv",
+      "input/counts.csv",
+      "leave_one_out.csv"
+    ],
+    "limits": "Estimates assume independent samples and an adequate design. Adjusted p-values apply to a test against zero. The twofold cutoff is an extra effect-size filter. Batch is unknown and could explain differences. Whole-sample RNA cannot separate cell mixture from within-cell changes."
+  },
+  {
+    "id": "F03",
+    "kind": "observed",
+    "statement": "Saa1 \u00b7 -7.46 log2 fold change \u00b7 96hrs vs 24hrs",
+    "gene": "ENSMUSG00000074115",
+    "estimate": -7.45576361198993,
+    "metric": "log2FoldChange",
+    "support": "Passes both filters \u00b7 adjusted P <1e-300",
+    "sensitivity": "Same direction after every omission",
+    "evidence": [
+      "genes.csv",
+      "normalized.csv",
+      "samples.csv",
+      "input/counts.csv",
+      "leave_one_out.csv"
+    ],
+    "limits": "Estimates assume independent samples and an adequate design. Adjusted p-values apply to a test against zero. The twofold cutoff is an extra effect-size filter. Batch is unknown and could explain differences. Whole-sample RNA cannot separate cell mixture from within-cell changes."
+  },
+  {
+    "id": "F04",
+    "kind": "observed",
+    "statement": "Thrsp \u00b7 +6.46 log2 fold change \u00b7 96hrs vs 24hrs",
+    "gene": "ENSMUSG00000035686",
+    "estimate": 6.464395384598857,
+    "metric": "log2FoldChange",
+    "support": "Passes both filters \u00b7 adjusted P 4.2e-247",
+    "sensitivity": "Same direction after every omission",
+    "evidence": [
+      "genes.csv",
+      "normalized.csv",
+      "samples.csv",
+      "input/counts.csv",
+      "leave_one_out.csv"
+    ],
+    "limits": "Estimates assume independent samples and an adequate design. Adjusted p-values apply to a test against zero. The twofold cutoff is an extra effect-size filter. Batch is unknown and could explain differences. Whole-sample RNA cannot separate cell mixture from within-cell changes."
+  },
+  {
+    "id": "F05",
+    "kind": "observed",
+    "statement": "Serpina3n \u00b7 -4.08 log2 fold change \u00b7 96hrs vs 24hrs",
+    "gene": "ENSMUSG00000021091",
+    "estimate": -4.0758337009869825,
+    "metric": "log2FoldChange",
+    "support": "Passes both filters \u00b7 adjusted P 7.1e-163",
+    "sensitivity": "Same direction after every omission",
+    "evidence": [
+      "genes.csv",
+      "normalized.csv",
+      "samples.csv",
+      "input/counts.csv",
+      "leave_one_out.csv"
+    ],
+    "limits": "Estimates assume independent samples and an adequate design. Adjusted p-values apply to a test against zero. The twofold cutoff is an extra effect-size filter. Batch is unknown and could explain differences. Whole-sample RNA cannot separate cell mixture from within-cell changes."
+  },
+  {
+    "id": "F06",
+    "kind": "observed",
+    "statement": "Orm2 \u00b7 -4.54 log2 fold change \u00b7 96hrs vs 24hrs",
+    "gene": "ENSMUSG00000061540",
+    "estimate": -4.539100236159633,
+    "metric": "log2FoldChange",
+    "support": "Passes both filters \u00b7 adjusted P 3.3e-125",
+    "sensitivity": "Same direction after every omission",
+    "evidence": [
+      "genes.csv",
+      "normalized.csv",
+      "samples.csv",
+      "input/counts.csv",
+      "leave_one_out.csv"
+    ],
+    "limits": "Estimates assume independent samples and an adequate design. Adjusted p-values apply to a test against zero. The twofold cutoff is an extra effect-size filter. Batch is unknown and could explain differences. Whole-sample RNA cannot separate cell mixture from within-cell changes."
+  },
+  {
+    "id": "F07",
+    "kind": "observed",
+    "statement": "Hsd3b5 \u00b7 +4.06 log2 fold change \u00b7 96hrs vs 24hrs",
+    "gene": "ENSMUSG00000038092",
+    "estimate": 4.056153113316488,
+    "metric": "log2FoldChange",
+    "support": "Passes both filters \u00b7 adjusted P 2.4e-109",
+    "sensitivity": "Same direction after every omission",
+    "evidence": [
+      "genes.csv",
+      "normalized.csv",
+      "samples.csv",
+      "input/counts.csv",
+      "leave_one_out.csv"
+    ],
+    "limits": "Estimates assume independent samples and an adequate design. Adjusted p-values apply to a test against zero. The twofold cutoff is an extra effect-size filter. Batch is unknown and could explain differences. Whole-sample RNA cannot separate cell mixture from within-cell changes."
+  },
+  {
+    "id": "F08",
+    "kind": "observed",
+    "statement": "Ugt2b1 \u00b7 +3.01 log2 fold change \u00b7 96hrs vs 24hrs",
+    "gene": "ENSMUSG00000035836",
+    "estimate": 3.0124898591767733,
+    "metric": "log2FoldChange",
+    "support": "Passes both filters \u00b7 adjusted P 5.7e-100",
+    "sensitivity": "Same direction after every omission",
+    "evidence": [
+      "genes.csv",
+      "normalized.csv",
+      "samples.csv",
+      "input/counts.csv",
+      "leave_one_out.csv"
+    ],
+    "limits": "Estimates assume independent samples and an adequate design. Adjusted p-values apply to a test against zero. The twofold cutoff is an extra effect-size filter. Batch is unknown and could explain differences. Whole-sample RNA cannot separate cell mixture from within-cell changes."
+  },
+  {
+    "id": "F09",
+    "kind": "observed",
+    "statement": "Gck \u00b7 +3.16 log2 fold change \u00b7 96hrs vs 24hrs",
+    "gene": "ENSMUSG00000041798",
+    "estimate": 3.156552083983076,
+    "metric": "log2FoldChange",
+    "support": "Passes both filters \u00b7 adjusted P 6.7e-99",
+    "sensitivity": "Same direction after every omission",
+    "evidence": [
+      "genes.csv",
+      "normalized.csv",
+      "samples.csv",
+      "input/counts.csv",
+      "leave_one_out.csv"
+    ],
+    "limits": "Estimates assume independent samples and an adequate design. Adjusted p-values apply to a test against zero. The twofold cutoff is an extra effect-size filter. Batch is unknown and could explain differences. Whole-sample RNA cannot separate cell mixture from within-cell changes."
+  },
+  {
+    "id": "F10",
+    "kind": "observed",
+    "statement": "Hp \u00b7 -2.68 log2 fold change \u00b7 96hrs vs 24hrs",
+    "gene": "ENSMUSG00000031722",
+    "estimate": -2.6825986435041527,
+    "metric": "log2FoldChange",
+    "support": "Passes both filters \u00b7 adjusted P 1.2e-93",
+    "sensitivity": "Same direction after every omission",
+    "evidence": [
+      "genes.csv",
+      "normalized.csv",
+      "samples.csv",
+      "input/counts.csv",
+      "leave_one_out.csv"
+    ],
+    "limits": "Estimates assume independent samples and an adequate design. Adjusted p-values apply to a test against zero. The twofold cutoff is an extra effect-size filter. Batch is unknown and could explain differences. Whole-sample RNA cannot separate cell mixture from within-cell changes."
+  },
+  {
+    "id": "F11",
+    "kind": "observed",
+    "statement": "Itih4 \u00b7 -3.02 log2 fold change \u00b7 96hrs vs 24hrs",
+    "gene": "ENSMUSG00000021922",
+    "estimate": -3.0191824542499472,
+    "metric": "log2FoldChange",
+    "support": "Passes both filters \u00b7 adjusted P 3e-88",
+    "sensitivity": "Same direction after every omission",
+    "evidence": [
+      "genes.csv",
+      "normalized.csv",
+      "samples.csv",
+      "input/counts.csv",
+      "leave_one_out.csv"
+    ],
+    "limits": "Estimates assume independent samples and an adequate design. Adjusted p-values apply to a test against zero. The twofold cutoff is an extra effect-size filter. Batch is unknown and could explain differences. Whole-sample RNA cannot separate cell mixture from within-cell changes."
+  },
+  {
+    "id": "F12",
+    "kind": "observed",
+    "statement": "Lrg1 \u00b7 -3.65 log2 fold change \u00b7 96hrs vs 24hrs",
+    "gene": "ENSMUSG00000037095",
+    "estimate": -3.646919294898262,
+    "metric": "log2FoldChange",
+    "support": "Passes both filters \u00b7 adjusted P 3.7e-82",
+    "sensitivity": "Same direction after every omission",
+    "evidence": [
+      "genes.csv",
+      "normalized.csv",
+      "samples.csv",
+      "input/counts.csv",
+      "leave_one_out.csv"
+    ],
+    "limits": "Estimates assume independent samples and an adequate design. Adjusted p-values apply to a test against zero. The twofold cutoff is an extra effect-size filter. Batch is unknown and could explain differences. Whole-sample RNA cannot separate cell mixture from within-cell changes."
+  },
+  {
+    "id": "F13",
+    "kind": "observed",
+    "statement": "Mki67 \u00b7 +1.32 log2 fold change \u00b7 96hrs vs 24hrs",
+    "gene": "ENSMUSG00000031004",
+    "estimate": 1.3184288324946107,
+    "metric": "log2FoldChange",
+    "support": "Passes both filters \u00b7 adjusted P 0.026",
+    "sensitivity": "Same direction after every omission",
+    "evidence": [
+      "genes.csv",
+      "normalized.csv",
+      "samples.csv",
+      "input/counts.csv",
+      "leave_one_out.csv"
+    ],
+    "limits": "Estimates assume independent samples and an adequate design. Adjusted p-values apply to a test against zero. The twofold cutoff is an extra effect-size filter. Batch is unknown and could explain differences. Whole-sample RNA cannot separate cell mixture from within-cell changes."
+  },
+  {
+    "id": "F14",
+    "kind": "observed",
+    "statement": "Pcna \u00b7 +0.43 log2 fold change \u00b7 96hrs vs 24hrs",
+    "gene": "ENSMUSG00000027342",
+    "estimate": 0.4306658487376846,
+    "metric": "log2FoldChange",
+    "support": "Does not pass both filters \u00b7 adjusted P 0.079",
+    "sensitivity": "Same direction after every omission",
+    "evidence": [
+      "genes.csv",
+      "normalized.csv",
+      "samples.csv",
+      "input/counts.csv",
+      "leave_one_out.csv"
+    ],
+    "limits": "Estimates assume independent samples and an adequate design. Adjusted p-values apply to a test against zero. The twofold cutoff is an extra effect-size filter. Batch is unknown and could explain differences. Whole-sample RNA cannot separate cell mixture from within-cell changes."
+  },
+  {
+    "id": "F15",
+    "kind": "observed",
+    "statement": "Mcm5 \u00b7 -2.50 log2 fold change \u00b7 96hrs vs 24hrs",
+    "gene": "ENSMUSG00000005410",
+    "estimate": -2.4960318836831403,
+    "metric": "log2FoldChange",
+    "support": "Passes both filters \u00b7 adjusted P 1.2e-12",
+    "sensitivity": "Same direction after every omission",
+    "evidence": [
+      "genes.csv",
+      "normalized.csv",
+      "samples.csv",
+      "input/counts.csv",
+      "leave_one_out.csv"
+    ],
+    "limits": "Estimates assume independent samples and an adequate design. Adjusted p-values apply to a test against zero. The twofold cutoff is an extra effect-size filter. Batch is unknown and could explain differences. Whole-sample RNA cannot separate cell mixture from within-cell changes."
+  },
+  {
+    "id": "F16",
+    "kind": "observed",
+    "statement": "Top2a \u00b7 +0.59 log2 fold change \u00b7 96hrs vs 24hrs",
+    "gene": "ENSMUSG00000020914",
+    "estimate": 0.5865471990376733,
+    "metric": "log2FoldChange",
+    "support": "Does not pass both filters \u00b7 adjusted P 0.36",
+    "sensitivity": "Direction depends on the sample set",
+    "evidence": [
+      "genes.csv",
+      "normalized.csv",
+      "samples.csv",
+      "input/counts.csv",
+      "leave_one_out.csv"
+    ],
+    "limits": "Estimates assume independent samples and an adequate design. Adjusted p-values apply to a test against zero. The twofold cutoff is an extra effect-size filter. Batch is unknown and could explain differences. Whole-sample RNA cannot separate cell mixture from within-cell changes."
+  }
+]

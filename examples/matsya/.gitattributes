@@ -1,0 +1,6 @@
+input/* -text
+results/* -text
+*.mcpb binary
+*.zip binary
+*.pptx binary
+input/*.csv whitespace=cr-at-eol
