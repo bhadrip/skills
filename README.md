@@ -2,6 +2,18 @@
 
 Public agent skills maintained by [bhadrip](https://github.com/bhadrip). Product compatibility is documented by each skill.
 
+## Long-Horizon Research
+
+[`long-horizon-research`](long-horizon-research/SKILL.md) runs and resumes
+bounded research campaigns. It assigns independent lines of inquiry, advances
+or retires hypotheses as evidence arrives, and verifies the findings that drive
+the decision.
+
+Copy the skill folder into your Codex skills directory and invoke
+`$long-horizon-research` with your research question, deadline, and resource
+limits. The package includes a [guide for unattended runs](long-horizon-research/references/unattended.md)
+and an optional Python runner for scheduled turns on macOS or Linux.
+
 ## Write in My Style
 
 [`write-in-my-style`](write-in-my-style/SKILL.md) learns a writing voice from

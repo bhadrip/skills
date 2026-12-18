@@ -1,0 +1,4 @@
+interface:
+  display_name: "Long-Horizon Research"
+  short_description: "Run and verify resumable research campaigns"
+  default_prompt: "Use $long-horizon-research to investigate a decision, run independent lines of inquiry, and deliver verified findings within the available budget."
