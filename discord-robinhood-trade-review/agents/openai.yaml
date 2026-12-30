@@ -1,0 +1,3 @@
+interface:
+  display_name: "Discord and Robinhood Trade Review"
+  short_description: "Review Discord alerts and Robinhood orders"

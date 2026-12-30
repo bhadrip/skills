@@ -2,6 +2,13 @@
 
 Public agent skills maintained by [bhadrip](https://github.com/bhadrip). Product compatibility is documented by each skill.
 
+## Discord and Robinhood Trade Review
+
+[`discord-robinhood-trade-review`](discord-robinhood-trade-review/SKILL.md)
+covers authorized Discord alert checks and Robinhood equity order previews,
+submissions, approvals, and fills. Invoke it as `$discord-robinhood-trade-review`
+with the channels or order you want to review.
+
 ## Long-Horizon Research
 
 [`long-horizon-research`](long-horizon-research/SKILL.md) runs and resumes
